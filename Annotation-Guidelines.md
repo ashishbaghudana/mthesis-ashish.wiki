@@ -55,6 +55,9 @@ No original annotation guidelines are provided from the JNLPBA corpus. The rules
 * **Different Mentions**: In certain other cases, the first entity might be complete and the others might be qualified by the first. As long as they the entities are encapsulated in separate structures, they qualify as separate entities. eg. `SPOC/B-protein domain/I-protein RNA/I-protein binding/I-protein proteins/I-protein Rbm15/B-protein and/O Spen/B-protein and/O Wtap/B-protein`. The proteins mentioned in this sentence would be _SPOC domain RNA binding proteins_, _Rbm15_, _Spen_, and	_Wtap_.
 
 ### Relations
+* Most relationships can be identified by a set of trigger words in the sentence. In our annotation guidelines, we describe some (Porter-stemmed) trigger words for easy identification. 
+
+* Some trigger words common to both Protein-DNA relationships and Protein-RNA relationships are: `"control", "increase", "restrict", "affect", "effect", "bind", "suppress", "augment", "declin", "stimul", "activ", "depend", "requir", "accumul"`
 
 #### Rules for Protein-DNA relations:
 
@@ -86,7 +89,7 @@ No original annotation guidelines are provided from the JNLPBA corpus. The rules
 
 * If a certain DNA entity element is _related_ to the same protein, given by two different names (especially if the protein name is abbreviated), both relationships should be recorded.
 
-* Possible trigger words that indiciate a protein - nucleic acid relationship are : `"control", "inhibit", "increase", "restrict", "regul", "translat", "transcript", "transcrib", "affect", "effect", "bind", "splice", "suppress", "augment", "declin", "stimul", "activ", "induc", "induct", "depend", "requir", "accumul"`.
+* Possible trigger words that indiciate a protein-DNA relationships are : `"inhibit", "regul", "transcript", "transcrib", "stimul", "activ", "induc", "induct"`.
 
 #### Rules for Protein-RNA relations:
 
@@ -103,6 +106,8 @@ No original annotation guidelines are provided from the JNLPBA corpus. The rules
   * **RNA Processing**:
     * ID: [_GO:0006396_](https://www.ebi.ac.uk/QuickGO/GTerm?id=GO:0006396)
     * Def: Any process involved in the conversion of one or more primary RNA transcripts into one or more mature RNA molecules.
+
+* Possible trigger words that indiciate a protein-DNA relationships are : `"translat", "splice"`.
 
 * Follow the same guidelines as protein - DNA relationships for protein - RNA relationships as well.
 
