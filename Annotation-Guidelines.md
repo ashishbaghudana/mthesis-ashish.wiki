@@ -110,7 +110,7 @@ are written as `a/O component/O of/O the/O m6A/B-protein RNA/I-protein methyltra
         * Example: "The `katX gene` of Bacillus subtilis is under dual control of `sigmaB` and `sigmaF`".  In the given example, we have the _words_ that clearly suggests that `katX gene` is related to `sigmaB` and `sigmaF` under the `gene expression` GO ontology. We do not need to infer anything here.
 
       2. We can **infer** the relation from the context:
-        * **TODO**: Give example
+        * Example: "`IL-2 gene` expression and `NF-kappa B` activation through CD28 requires reactive oxygen production by `5-lipoxygenase`". Even though `5-lipoxygenase` does not directly cause transcription of `IL-2 gene`, the sentence implies that `IL-2 gene` expression _depends_ on `5-lipoxygenase`. This would be annotated under the GO ontology `gene expression`.
 
 #### General rules for relations:
 
