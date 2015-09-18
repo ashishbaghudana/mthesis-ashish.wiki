@@ -110,7 +110,7 @@ No original annotation guidelines are provided from the JNLPBA corpus. The rules
 
 * A relation is meaningful if either of following two conditions is true:
       1. We can find the written _words_ used by the author that implies that there can be a relation (in this case, the relation is not inferred):
-        * Example: "The `katX gene` of Bacillus subtilis is under dual control of `sigmaB` and `sigmaF`".  In the given example, we have the _words_ that clearly suggests that `katX gene` is related to `sigmaB` and `sigmaF` under the `gene expression` GO ontology. We do not need to infer anything here.
+        * Example: "The `katX gene` of Bacillus subtilis is under dual `control` of `sigmaB` and `sigmaF`".  In the given example, we have the _words_ that clearly suggests that `katX gene` is related to `sigmaB` and `sigmaF` under the `gene expression` GO ontology. We do not need to infer anything here.
 
       2. We can **infer** the relation from the context:
         * Example: "`IL-2 gene` expression and `NF-kappa B` activation through CD28 requires reactive oxygen production by `5-lipoxygenase`". Even though `5-lipoxygenase` does not directly cause transcription of `IL-2 gene`, the sentence implies that `IL-2 gene` expression _depends_ on `5-lipoxygenase`. This would be annotated under the GO ontology `gene expression`.
