@@ -6,6 +6,7 @@
       * 2,000 abstracts were manually annotated for 36 terminal classes, which were then simplified to the 5 mentioned above, for the BioNLP/NLPBA 2004 task.
       * The publication year for all the training documents is within 1990-99.  
       * More information about the JNLPBA corpus is available [here](http://www.nactem.ac.uk/tsujii/GENIA/ERtask/report.html)
+      * The details of JNLPBA corpus annotation are not explicitly mentioned. The source for the paper describing the creation of the dataset is [here](http://www.nactem.ac.uk/tsujii/GENIA/ERtask/shared_task_intro.pdf)
 
 # Annotation Information
 
