@@ -38,6 +38,8 @@ are written as `a/O component/O of/O the/O m6A/B-protein RNA/I-protein methyltra
 
 ### Entity Classes: Protein, DNA, RNA
 
+No original annotation guidelines are provided from the JNLPBA corpus. The rules below follow from our own observations of the JNLPBA corpus.
+
 * **Annotation Format**: The JNLPBA corpus is tagged in the BIO format - beginning, inside and outside. One entity consists of the phrase originating from `B-`to `O` - no more, no less. Even if the tag contains articles such as `a, an, the`, conjunctions such as `of, for, and`, open parenthesis, closed parenthesis or commas, if its tag is not `O`, it automatically is (a part of) an entity.
 
 * **Entity ranges**: The BIO format defines entity ranges specifically with `B` as the starting of the entity, `I` as the continuation of that entity and the first `O` as the end of the entity. e.g. `The/O katX/B-DNA gene/I-DNA of/O Bacillus/O subtilis/O`. The entity here is _katX gene_, which is of the class DNA.
@@ -58,20 +60,20 @@ are written as `a/O component/O of/O the/O m6A/B-protein RNA/I-protein methyltra
 
 * Protein - DNA relationships are mainly of the types
   * **Gene Expression**:
-    * ID: _[GO:0010467]_(https://www.ebi.ac.uk/QuickGO/GTerm?id=GO:0010467)
+    * ID: [_GO:0010467_](https://www.ebi.ac.uk/QuickGO/GTerm?id=GO:0010467)
     * Def: The process in which a gene's sequence is converted into a mature gene product or products (proteins or RNA). This includes the production of an RNA transcript as well as any processing to produce a mature RNA product or an mRNA (for protein-coding genes) and the translation of that mRNA into protein. Protein maturation is included when required to form an active form of a product from an inactive precursor form.
     * **Transcription**:
-      * ID: _[GO:0006351]_(https://www.ebi.ac.uk/QuickGO/GTerm?id=GO:0006351)
+      * ID: [_GO:0006351_](https://www.ebi.ac.uk/QuickGO/GTerm?id=GO:0006351)
       * Def: The cellular synthesis of RNA on a template of DNA.
   * **DNA Repair**:
-    * ID: _[GO:0006281]_(https://www.ebi.ac.uk/QuickGO/GTerm?id=GO:0006281)
+    * ID: [_GO:0006281_](https://www.ebi.ac.uk/QuickGO/GTerm?id=GO:0006281)
     * Def: The process of restoring DNA after damage. Genomes are subject to damage by chemical and physical agents in the environment (e.g. UV and ionizing radiations, chemical mutagens, fungal and bacterial toxins, etc.) and by free radicals or alkylating agents endogenously generated in metabolism. DNA is also damaged because of errors during its replication. A variety of different DNA repair pathways have been reported that include direct reversal, base excision repair, nucleotide excision repair, photoreactivation, bypass, double-strand break repair pathway, and mismatch repair pathway.
   * **Regulation of Gene Silencing**:
-    * ID: _[GO:0060968]_(https://www.ebi.ac.uk/QuickGO/GTerm?id=GO:0060968)
+    * ID: [_GO:0060968_](https://www.ebi.ac.uk/QuickGO/GTerm?id=GO:0060968)
     * Any process that modulates the rate, frequency, or extent of gene silencing, the transcriptional or post-transcriptional process carried out at the cellular level that results in long-term gene inactivation.
     * Look for gene silencing governed by proteins only. Gene silencing can be otherwise performed by RNA as well, and can also be done at the mRNA level.
   * **Chromatin Remodelling**:
-    * ID: _[GO:0006338]_(https://www.ebi.ac.uk/QuickGO/GTerm?id=GO:0006338)
+    * ID: [_GO:0006338_](https://www.ebi.ac.uk/QuickGO/GTerm?id=GO:0006338)
     * Def: Dynamic structural changes to eukaryotic chromatin occurring throughout the cell division cycle. These changes range from the local changes necessary for transcriptional regulation to global changes necessary for chromosome segregation.
 
 * Try to relate mention of DNA entity instances to the closest protein entity. It is likely that some mentions of DNA entities are unrelated to any protein entity. In these cases, do not forcefully annotate a relationship where one does not exist.
@@ -90,16 +92,16 @@ are written as `a/O component/O of/O the/O m6A/B-protein RNA/I-protein methyltra
 
 * Protein-RNA relationships are mostly of the types:
   * **Translation**:
-    * ID: _[GO:0006412]_(https://www.ebi.ac.uk/QuickGO/GTerm?id=GO:0006412)
+    * ID: [_GO:0006412_](https://www.ebi.ac.uk/QuickGO/GTerm?id=GO:0006412)
     * Def: The cellular metabolic process in which a protein is formed, using the sequence of a mature mRNA molecule to specify the sequence of amino acids in a polypeptide chain. Translation is mediated by the ribosome, and begins with the formation of a ternary complex between aminoacylated initiator methionine tRNA, GTP, and initiation factor 2, which subsequently associates with the small subunit of the ribosome and an mRNA. Translation ends with the release of a polypeptide chain from the ribosome.
   * **RNA Splicing**:
-    * ID: _[GO:0008380]_(https://www.ebi.ac.uk/QuickGO/GTerm?id=GO:0008380)
+    * ID: [_GO:0008380_](https://www.ebi.ac.uk/QuickGO/GTerm?id=GO:0008380)
     * Def: The process of removing sections of the primary RNA transcript to remove sequences not present in the mature form of the RNA and joining the remaining sections to form the mature form of the RNA.
   * **RNA Modification or RNA Editing**:
-    * ID: _[GO:0009451]_(https://www.ebi.ac.uk/QuickGO/GTerm?id=GO:0009451)
+    * ID: [_GO:0009451_](https://www.ebi.ac.uk/QuickGO/GTerm?id=GO:0009451)
     * Def: The covalent alteration of one or more nucleotides within an RNA molecule to produce an RNA molecule with a sequence that differs from that coded genetically.
   * **RNA Processing**:
-    * ID: _[GO:0006396]_(https://www.ebi.ac.uk/QuickGO/GTerm?id=GO:0006396)
+    * ID: [_GO:0006396_](https://www.ebi.ac.uk/QuickGO/GTerm?id=GO:0006396)
     * Def: Any process involved in the conversion of one or more primary RNA transcripts into one or more mature RNA molecules.
 
 * Follow the same guidelines as protein - DNA relationships for protein - RNA relationships as well.
