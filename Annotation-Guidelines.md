@@ -44,7 +44,9 @@ No original annotation guidelines are provided from the JNLPBA corpus. The rules
 
 * **Entity ranges**: The BIO format defines entity ranges specifically with `B` as the starting of the entity, `I` as the continuation of that entity and the first `O` as the end of the entity. e.g. `The/O katX/B-DNA gene/I-DNA of/O Bacillus/O subtilis/O`. The entity here is _katX gene_, which is of the class DNA.
 
-* **Rule of acronyms**: If the acronym is part of the entity (as given by the rules above), it will be included in the entity name. eg. `Anti-Ro/B-protein (/I-protein SSA/I-protein )/I-protein autoantibodies/I-protein`. `(SSA)` will be part of the entity.
+* **Rule of acronyms**: If the acronym is part of the entity (as given by the rules above), it will be included in the entity name.
+    * **Case 1**: The acronym is in the middle of the entity. eg. `Anti-Ro/B-protein (/I-protein SSA/I-protein )/I-protein autoantibodies/I-protein`. `(SSA)` will be part of the entity.
+    * **Case 2**: The acronym is at the end of the entity. eg. `protein/B-protein 53/I-protein (/I-protein p53/I-protein )/I-protein`. `(p53)` will be part of the entity.
 
 * **Entity Length**: An entity has to be of a minimum length 1 and can be arbitrarily long.
 
