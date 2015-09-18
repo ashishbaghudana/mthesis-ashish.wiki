@@ -1,5 +1,5 @@
 ## Documents for Annotation
-* We annotate PubMed articles (abstracts & PubMed Central full-text articles):
+* We annotate PubMed articles (abstracts only):
     * Number of Abstracts: 100
     * PubMed articles are randomly sampled from the JNLPBA corpus. These have already been annotated with entity labels from the 5 classes - Protein, DNA, RNA, Cell Line and Cell Type.
       * The corpus was formed by filtering MEDLINE entries using the MeSH terms 'human', 'blood cells' and 'transcription factors'.
@@ -10,13 +10,13 @@
 # Annotation Information
 
 The entity classes follow JNLPBA corpus guidelines, with the 5 classes - Protein, DNA, RNA, Cell Type and Cell Line. We make use of only 3 out of the 5 classes:
-    * `Proteins`
-    * `DNA`
-    * `RNA`
+* `Proteins`
+* `DNA`
+* `RNA`
 
 We annotate the relations:
-    * `Proteins` <--> `DNA`
-    * `Proteins` <--> `RNA`
+* `Proteins` <--> `DNA`
+* `Proteins` <--> `RNA`
 
 ## Annotation Rules
 
