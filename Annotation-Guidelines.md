@@ -1,6 +1,6 @@
 ## Documents for Annotation
 * We annotate PubMed articles (abstracts only):
-    * Number of Abstracts: 100
+    * Number of Abstracts: 100-200 (**TODO**: to be clarified later)
     * PubMed articles are randomly sampled from the JNLPBA corpus. These have already been annotated with entity labels from the 5 classes - Protein, DNA, RNA, Cell Line and Cell Type.
       * The corpus was formed by filtering MEDLINE entries using the MeSH terms 'human', 'blood cells' and 'transcription factors'.
       * 2,000 abstracts were manually annotated for 36 terminal classes, which were then simplified to the 5 mentioned above, for the BioNLP/NLPBA 2004 task.
