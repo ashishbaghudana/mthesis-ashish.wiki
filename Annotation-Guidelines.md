@@ -61,6 +61,10 @@ No original annotation guidelines are provided from the JNLPBA corpus. The rules
 
 * Some trigger words common to both Protein-DNA relationships and Protein-RNA relationships are: `"control", "increase", "restrict", "affect", "effect", "bind", "suppress", "augment", "declin", "stimul", "activ", "depend", "requir", "accumul"`
 
+#### Properties of Relationships
+* **Time Dependence**: All categories of Protein-DNA or Protein-RNA relationships have the property of time dependence. The action of the protein on the nucleic acid might not be immediate and may be visible only after a certain time period.
+    * For instance, in document [92251244](https://www.tagtog.net/jmcejuela/relna/pool/aNprQW_6BsOV6lEX8qhvjGXwSNi4-92251244), ISG15 mRNA has a time dependent relationship with IFN-alpha.
+
 #### Rules for Protein-DNA relations:
 
 * Protein - DNA relationships are mainly of the types
