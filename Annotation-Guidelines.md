@@ -65,6 +65,9 @@ No original annotation guidelines are provided from the JNLPBA corpus. The rules
 * **Time Dependence**: All categories of Protein-DNA or Protein-RNA relationships have the property of time dependence. The action of the protein on the nucleic acid might not be immediate and may be visible only after a certain time period.
     * For instance, in document [92251244](https://www.tagtog.net/jmcejuela/relna/pool/aNprQW_6BsOV6lEX8qhvjGXwSNi4-92251244), ISG15 mRNA has a time dependent relationship with IFN-alpha.
 
+* **Entity Specificity**: Annotate only those relationships which are specific, i.e. there is a specific protein name, and a specific nucleic acid. **DO NOT** annotate if the protein names or nucleic acids names are generic.
+    * **TODO** Give example
+
 #### Rules for Protein-DNA relations:
 
 * Protein - DNA relationships are mainly of the types
