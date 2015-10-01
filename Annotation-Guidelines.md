@@ -35,8 +35,12 @@ complex	I-protein
 
 are written as `a/O component/O of/O the/O m6A/B-protein RNA/I-protein methyltransferase/I-protein complex/I-protein`
 
+### **Rostlab Annotations for JNLPBA Corpus**
 
-### Entity Classes: Protein, DNA, RNA
+* **Entity Types**: We annotate entities of the type Protein, DNA, RNA.
+* 
+
+### **Original Annotations** - Entity Classes: Protein, DNA, RNA
 
 No original annotation guidelines are provided from the JNLPBA corpus. The rules below follow from our own observations of the JNLPBA corpus.
 
