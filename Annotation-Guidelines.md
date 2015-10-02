@@ -38,7 +38,16 @@ are written as `a/O component/O of/O the/O m6A/B-protein RNA/I-protein methyltra
 ### **Rostlab Annotations for JNLPBA Corpus**
 
 * **Entity Types**: We annotate entities of the type Protein, DNA, RNA.
-* 
+* **Normalization**: An entity is normalizable if it can be looked up in a standard database.
+    * For example, protein entities must be searchable in Uniprot and must have a single unique Uniprot ID.
+* **What comprises an entity**:
+    * **Proteins**: Protein entities must be normalizable as per the definition above. Refer to the standard Uniprot database before annotation a protein.
+        * Do not annotate protein classes or families as entities.
+        * Example 1: _non erythroid nuclear proteins_ **IS NOT** a protein entity.
+        * Example 2: In _B cell-specific nuclear factor, OTF-2_, only _OTF-2_ is the protein entity.
+        * Example 3: 
+    * **DNA**: DNA entities do not have a standard database, they are annotated from the meaning and context of the article. In general, do not divide entities where it is not required.
+        * For example, _silencer of the human epsilon globin encoding gene_ is one entity.
 
 ### **Original Annotations** - Entity Classes: Protein, DNA, RNA
 
