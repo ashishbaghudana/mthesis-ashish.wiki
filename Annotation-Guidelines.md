@@ -59,6 +59,12 @@ are written as `a/O component/O of/O the/O m6A/B-protein RNA/I-protein methyltra
         * For example, steady state _immunoglobulin heavy chain mRNA_ is an RNA entity.
         * Another example, increase in _HIV-1 RNA_.
 
+* **Entity Boundaries**: Look for the shortest possible boundaries that cover the entire length of an entity. Do not split the entity if the meaning is lost. For instance, in `silencer of the human epsilon globin encoding gene`, it does not make sense to split into `silencer` and `human epsilon globin encoding gene`. (This was done in the original JNLPBA corpus).
+
+* **Rule of acronyms**: If the acronym is part of the entity (as given by the rules above), it will be included in the entity name.
+    * **Case 1**: The acronym is in the middle of the entity. eg. `Anti-Ro/B-protein (/I-protein SSA/I-protein )/I-protein autoantibodies/I-protein`. `(SSA)` will be part of the entity.
+    * **Case 2**: The acronym is at the end of the entity. eg. `protein/B-protein 53/I-protein (/I-protein p53/I-protein )/I-protein`. `(p53)` will be part of the entity. 
+
 ### **Original Annotations** - Entity Classes: Protein, DNA, RNA
 
 No original annotation guidelines are provided from the JNLPBA corpus. The rules below follow from our own observations of the JNLPBA corpus.
@@ -83,6 +89,8 @@ No original annotation guidelines are provided from the JNLPBA corpus. The rules
 * Most relationships can be identified by a set of trigger words in the sentence. In our annotation guidelines, we describe some (Porter-stemmed) trigger words for easy identification. 
 
 * Some trigger words common to both Protein-DNA relationships and Protein-RNA relationships are: `"control", "increase", "restrict", "affect", "effect", "bind", "suppress", "augment", "declin", "stimul", "activ", "depend", "requir", "accumul"`
+
+* **TODO** Is there a need for a coreference relationship? For instance, if an entity is referred to both in its expanded and abbreviated form.
 
 #### Properties of Relationships
 * **Time Dependence**: All categories of Protein-DNA or Protein-RNA relationships have the property of time dependence. The action of the protein on the nucleic acid might not be immediate and may be visible only after a certain time period.
