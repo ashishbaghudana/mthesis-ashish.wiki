@@ -45,9 +45,13 @@ are written as `a/O component/O of/O the/O m6A/B-protein RNA/I-protein methyltra
         * Do not annotate protein classes or families as entities.
         * Example 1: _non erythroid nuclear proteins_ **IS NOT** a protein entity.
         * Example 2: In _B cell-specific nuclear factor, OTF-2_, only _OTF-2_ is the protein entity.
-        * Example 3: 
+        * Example 3: _NF-Kappa B as a transcriptional activator of granulocyte-macrophage colony-stimulating gene_. The only protein entity here is _NF-Kappa B_. _transcriptional activator_ is only a description for the protein, and not an entity.
     * **DNA**: DNA entities do not have a standard database, they are annotated from the meaning and context of the article. In general, do not divide entities where it is not required.
         * For example, _silencer of the human epsilon globin encoding gene_ is one entity.
+        * All immunoglobulin genes contain a conserved _octanucleotide promoter element, ATGCAAAT_. Here, _immunoglobulin genes_ does not qualify as a DNA entity, whereas _octanucleotide promoter element, ATGCAAAT_ does.
+    * **RNA**: RNA entities, like DNA entities do not have a standardized database. However, they are usually easier to identify. Look for keywords such as mRNA or transcripts as the prefix to understand which are RNA entities.
+        * For example, steady state _immunoglobulin heavy chain mRNA_ is an RNA entity.
+        * Another example, increase in _HIV-1 RNA_.
 
 ### **Original Annotations** - Entity Classes: Protein, DNA, RNA
 
