@@ -5,7 +5,7 @@
     * This gives 1145 proteins.
     * For each protein obtained from the step above, we obtain a list of publications that have cited this specific protein. From among the list publications, we further filter those papers that have been cited for __INTERACTION WITH ...__.
     * This forms our initial corpus without any entity recognition.
-    * From our initial corpus of 1948 PMID abstracts, we filter 150 abstracts for entity recognition.
+    * From our initial corpus of 1461 PMID abstracts, we filter 150 abstracts for entity recognition.
     * We run the list of 150 abstracts through [GNormPlus](http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/tmTools/) Tagger, a named entity recognizer through its API.
       * By default, GNormPlus annotates entities of the type:
           * Gene (or Gene Product)
