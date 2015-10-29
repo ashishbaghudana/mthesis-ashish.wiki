@@ -1,4 +1,4 @@
-This document is **DEPRECATED** and kept for archiving reasons. The original scope of the relna corpus was to annotate Protein to DNA and RNA interactions. This was later changed, as currently done, to annotate Transcription Factor to Gene interactions.
+This document is **DEPRECATED** and kept for archiving reasons. The original scope of the relna corpus was to annotate Protein to DNA and RNA interactions. This was changed to finally annotate Transcription Factor to Gene interactions.
 
 The new guidelines can be found here: [[relna-corpus:-Annotation-Guidelines]]
 
