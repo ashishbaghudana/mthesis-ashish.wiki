@@ -1,4 +1,5 @@
 ## Documents for Annotation
+
 * We annotate PubMed articles (abstracts only):
     * Number of Abstracts: 150
     * SwissProt is filtered for proteins from _Homo sapiens_ and having GO Term [GO:0003700](http://amigo.geneontology.org/amigo/term/GO:0003700) - transcription factor activity, sequence-specific DNA binding.
